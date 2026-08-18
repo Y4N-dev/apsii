@@ -4,18 +4,19 @@ public class Banco {
     public double saldo;
 
     public Banco(String novoNome, String novoCPF, double novoSaldo){
-        this.nome = novoNome;
+        this.setNome = novoNome;
         this.cpf = novoCPF;
         this.saldo = novoSaldo;
     }
     public Banco() {
-        this.nome = "Sem nome";
+        this.setNome = "Sem nome";
         this.cpf = "Nem Nasceu";
         this.saldo = 0;
     }
-    public Banco(String novoNomeUm, String novoCPFUm, double novoSaldoUm) {
-        this.nome = novoNomeUm;
-        this.cpf = novoCPFUm;
-        this.saldo = novoSaldoUm;
+    public String getNome(){
+        return nome;
+    }
+    public void setNome(String novoNome){
+        this.nome = novoNome;
     }
 }
